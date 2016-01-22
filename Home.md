@@ -8,7 +8,7 @@ Marcotti-Light captures full-time match results and, where applicable, penalty k
 
 Yes, the Marcotti data schemas are named in honor of football pundit Gabriele Marcotti.  The project has nothing to do with him, but [he did appreciate the gesture.](http://www.soccermetrics.net/vanity-alert/thank-you-gabriele-marcotti)
 
-## Why Marcotti?
+## Why Marcotti-Light?
 
 Analytics projects depend on data, and the collection and preprocessing of data takes up between 60-80% of a typical project.  As project scope gets more complicated, the challenge of collecting and wrangling data becomes more daunting and painful.  This data schema project grew out of a desire to collect football data once and access it multiple times and in multiple ways.
 
@@ -17,7 +17,7 @@ Analytics projects depend on data, and the collection and preprocessing of data 
 The Marcotti schema was originally called the Football Match Results Database.  It was created in 2011 and was 
 refined and extended over the following years.  The data models defined by the schema served as the foundation for the Soccermetrics API products, and an analytics library was written to interact with the models.
 
-Marcotti-Light was created to support the former ResultsPage website as a stripped down version of Marcotti that contained full-time results of teams in various types of competitions.  It was open-sourced in November of 2015 [link here](http://www.soccermetrics.net/software-development/marcotti-light-now-open-sourced-on-github).
+Marcotti-Light was created to support the former ResultsPage website as a stripped down version of Marcotti that contained full-time results of teams in various types of competitions.  It was open-sourced in November of 2015 ([link here](http://www.soccermetrics.net/software-development/marcotti-light-now-open-sourced-on-github)).
 
 ## The Current Marcotti-Light Schema
 
